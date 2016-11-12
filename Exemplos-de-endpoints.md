@@ -6,6 +6,8 @@ Alguns exemplos de coisas que já dá para fazer:
   http://gabsurita.pythonanywhere.com/institutos
 - Ver um instituto
   http://gabsurita.pythonanywhere.com/institutos/ic
+- Ver os institutos oferecendo disciplinas em um periodo
+  http://gabsurita.pythonanywhere.com/institutos/ic/periodos/2016s2
 - Listar disciplinas oferecidas por um instituto em um periodo
   http://gabsurita.pythonanywhere.com/institutos/ic/periodos/2016s2/disciplinas
 - Verificar informações de disciplinas em um periodo
