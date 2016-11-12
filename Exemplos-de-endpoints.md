@@ -12,9 +12,9 @@ http://gabsurita.pythonanywhere.com/institutos
 
 http://gabsurita.pythonanywhere.com/institutos/ic
 
-- Ver os institutos oferecendo disciplinas em um periodo
+- Ver os institutos oferecendo disciplinas em um periodo (sf - férias)
 
-http://gabsurita.pythonanywhere.com/institutos/periodos/2016s2
+http://gabsurita.pythonanywhere.com/institutos/periodos/2016sf
 
 - Listar disciplinas oferecidas por um instituto em um periodo
 
