@@ -14,7 +14,7 @@ http://gabsurita.pythonanywhere.com/institutos/ic
 
 - Ver os institutos oferecendo disciplinas em um periodo
 
-http://gabsurita.pythonanywhere.com/institutos/ic/periodos/2016s2
+http://gabsurita.pythonanywhere.com/institutos/periodos/2016s2
 
 - Listar disciplinas oferecidas por um instituto em um periodo
 
